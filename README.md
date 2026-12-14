@@ -2,9 +2,12 @@
 
 # Para Pack | iOS 27 Icon Pack for Android
 
+[![Download latest APK](https://img.shields.io/badge/Download_Latest_APK-176B47?style=for-the-badge&logo=android&logoColor=white)](https://github.com/harshpreeetsingh/para-pack/releases/latest/download/Para-Pack.apk)
+<!-- Include Para-Pack.apk in each new release to keep this button working. -->
+
 Looking for the best iOS 27 icon pack for your Android home screen? Para Pack gives compatible Android launchers an iPhone-inspired look with a searchable gallery and a simple setup.
 
-[Download the APK](https://github.com/harshpreeetsingh/para-pack/releases/latest) · [Para Pack website](https://harshpreeetsingh.github.io/para-pack/)
+[Release notes](https://github.com/harshpreeetsingh/para-pack/releases/latest) · [Para Pack website](https://harshpreeetsingh.github.io/para-pack/)
 
 <p align="center">
   <img src="screenshots/home.png" alt="Para Pack home and icon artwork" width="230">
