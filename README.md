@@ -13,7 +13,7 @@ Inspired by the official iOS 27 Apple design language.
 
 No fake icons. No clutter. Just a clean, consistent pack.
 
-[Release notes](https://github.com/harshpreeetsingh/para-pack/releases/latest) · [Para Pack website](https://harshpreeetsingh.github.io/para-pack/)
+[Release notes](https://github.com/harshpreeetsingh/para-pack/releases/latest)
 
 <p align="center">
   <img src="screenshots/home.png" alt="Para Pack home and icon artwork" width="230">
@@ -34,5 +34,3 @@ Open **Browse icons** to see the collection or **Apply pack** to find a compatib
 ## Build from source
 
 Use Android Studio with JDK 17 and Android SDK 36, or run `./gradlew assembleDebug`. The debug APK is written to `app/build/outputs/apk/debug/`.
-
-The app uses CandyBar FOSS for its icon browser and launcher integrations. [LICENSE.md](LICENSE.md) contains the inherited source license and copyright notice. App logos and artwork belong to their respective owners.
