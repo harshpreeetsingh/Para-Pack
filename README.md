@@ -9,9 +9,9 @@ Just the best iOS icon pack available anywhere.
 
 After hours of searching and disappointment, I created my own.
 
-Inspired by the official iOS 27 Apple design language.
+Inspired by the official iOS 27 c.
 
-No fake icons. No clutter. Just a clean, consistent pack.
+No fake icons. No clutter.
 
 [Release notes](https://github.com/harshpreeetsingh/para-pack/releases/latest)
 
@@ -24,7 +24,6 @@ No fake icons. No clutter. Just a clean, consistent pack.
 ## What I worked on
 
 - Curating the collection and preparing icons with consistent framing and finish.
-- Designing the home screen and tuning the four-column gallery for comfortable scanning.
 - Matching artwork to Android launcher entries and checking the screens on a phone.
 
 ## How to use it
