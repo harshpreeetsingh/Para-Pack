@@ -6,9 +6,12 @@
 <!-- Include Para-Pack.apk in each new release to keep this button working. -->
 
 Just the best iOS icon pack available anywhere.
-After finding for hours and disaapointments I just created one
-This includes official iOS 27 apple design
-No fake bs
+
+After hours of searching and disappointment, I created my own.
+
+Inspired by the official iOS 27 Apple design language.
+
+No fake icons. No clutter. Just a clean, consistent pack.
 
 [Release notes](https://github.com/harshpreeetsingh/para-pack/releases/latest) · [Para Pack website](https://harshpreeetsingh.github.io/para-pack/)
 
