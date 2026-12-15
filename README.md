@@ -17,8 +17,6 @@ No fake icons. No clutter.
 
 <p align="center">
   <img src="screenshots/home.png" alt="Para Pack home and icon artwork" width="230">
-  <img src="screenshots/browse.png" alt="Searchable four-column icon gallery" width="230">
-  <img src="screenshots/apply.png" alt="Launcher selection screen" width="230">
 </p>
 
 ## What I worked on
